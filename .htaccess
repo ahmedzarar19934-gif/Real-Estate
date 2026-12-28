@@ -1,0 +1,13 @@
+# ---- Custom error pages ----
+# XAMPP: the project lives in /real_estate_php/.  On free hosting (InfinityFree) use /404.php, /403.php, /500.php
+ErrorDocument 404 /real_estate_php/404.php
+ErrorDocument 403 /real_estate_php/403.php
+ErrorDocument 500 /real_estate_php/500.php
+
+# Do not list folder contents
+Options -Indexes
+
+# Do not let visitors download database dumps, logs or notes
+<FilesMatch "\.(sql|md|txt|log)$">
+  Require all denied
+</FilesMatch>
